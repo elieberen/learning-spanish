@@ -1,2 +1,21 @@
-.vscode
-/practice/
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# MkDocs build output
+site/
+
+# Node
+node_modules/
+
+# Practice files (private, local only)
+practice/
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,18 +1,32 @@
-# Spanish Learning Materials
+# Español A2 — Learning Materials
 
-This repository stores Spanish learning materials organized by topic. Current focus: verb tenses. Files are written in Markdown for easy editing and future printable memos.
+A website with Spanish A2 learning materials, built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
 
-Structure (partial)
+## Content Sections
 
-- tenses/ — grammar notes for pretérito perfecto, indefinido, imperfecto (tables, examples, irregulars)
+- **Gramática** (Grammar) — verb tenses, ser/estar/haber usage, and more
+- **Temas** (Topics) — practical content by situations: daily routine, family, vacations…
+- **Expresiones** (Expressions) — useful phrases, idioms, and everyday expressions
 
-How to use
+## Local Development
 
-- Read the topic files in tenses/ for quick reference.
-- Add practice drafts in practice/submissions/ (create that folder when needed).
-- Use the templates/ and memos/ folders later for printable study sheets.
+```bash
+# First-time setup
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+npm install          # also installs git hooks via husky
 
-Notes
+# Dev server
+source venv/bin/activate
+mkdocs serve
+# Open http://127.0.0.1:8000/
+```
 
-- Intended for A2-level study; add examples and homework entries to practice.
-- Keep files short and focused; name files by topic (e.g., "empezar-acabar-usage.md").
+## Adding Content
+
+See `.agents/content-guide.md` for templates and naming conventions.
+
+## Deployment
+
+The site is automatically deployed to GitHub Pages on every push to `master`.

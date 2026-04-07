@@ -1,11 +1,25 @@
-## IMPORTANT! DO THIS ALWAYS!
+# AI Agent Instructions
 
-### Post-completion and answer follow-up
+This is a Spanish A2 learning materials site built with MkDocs + Material theme.
 
-- After summarizing work and reporting "done", stop and ask the user for next instructions instead of closing.
-- After answering a user question or preparing any other response, stop and ask the user for next instructions instead of closing.
-- Use a single follow-up question that allows freeform text and (optionally) quick-choice buttons.
-- Wait for the user reply and resume only after receiving it.
+## Internal Documentation
 
-ask_user payload (copyable) { "question":"I finished: <one-line summary>. Anything else you want me to do? Type instructions
-or choose an option.", "choices":["Option A","Option B"], "allow_freeform":true }
+Detailed guides for working with this project are in `.agents/`:
+
+- [Architecture](.agents/architecture.md) — project structure, deployment, local dev setup
+- [Content Guide](.agents/content-guide.md) — how to add content, links to [templates](.agents/templates/index.md)
+- [Style Guide](.agents/style-guide.md) — formatting rules, language mixing, frontmatter conventions
+
+## Quick Reference
+
+- **Published content lives in:** `docs/`
+- **Site config:** `mkdocs.yaml`
+- **Build:** `mkdocs build --strict` (requires venv activated)
+- **Serve locally:** `mkdocs serve`
+- **Lint:** `npx markdownlint-cli2 'docs/**/*.md'`
+- **Format:** `npm run format:check`
+- **Deployment:** Automatic via GitHub Actions on push to `master`
+
+## Post-completion follow-up
+
+After summarizing work and reporting "done", stop and ask the user for next instructions.

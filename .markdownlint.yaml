@@ -1,0 +1,16 @@
+# markdownlint configuration for Spanish learning content
+
+# Disable line length — tables and Spanish prose are naturally long
+MD013: false
+
+# Allow duplicate headings across sections (e.g. "Ejemplos" appears in every tense file)
+MD024: false
+
+# Allow inline HTML (for potential future interactive elements)
+MD033: false
+
+# First line need not be a top-level heading (frontmatter comes first)
+MD041: false
+
+# Allow blank lines between consecutive blockquotes (needed for multiple GFM alerts)
+MD028: false

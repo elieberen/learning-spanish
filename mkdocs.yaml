@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
+
+site_name: Español A2
+site_description: Materiales de aprendizaje de español — nivel A2
+site_url: ""
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Modo oscuro
+    - scheme: slate
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Modo claro
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+plugins:
+  - search:
+      lang: es
+  - tags
+
+markdown_extensions:
+  - markdown_gfm_admonition
+  - tables
+  - attr_list
+  - def_list
+  - footnotes
+  - toc:
+      permalink: true
+
+extra:
+  generator: false
+
+nav:
+  - Inicio: index.md
+  - Gramática:
+      - grammar/index.md
+      - Tiempos verbales:
+          - Presente de indicativo: grammar/tenses/presente-indicativo.md
+          - Pretérito perfecto: grammar/tenses/preterito-perfecto.md
+          - Pretérito indefinido: grammar/tenses/preterito-indefinido.md
+          - Pretérito imperfecto: grammar/tenses/preterito-imperfecto.md
+          - Futuro simple: grammar/tenses/futuro-simple.md
+          - Futuro próximo: grammar/tenses/futuro-proximo.md
+  - Temas:
+      - topics/index.md
+      - Rutinas diarias: topics/rutinas.md
+      - Cuando era pequeña: topics/cuando-era-pequena.md
+      - Salud: topics/salud.md
+      - Semana Santa y Pascua: topics/semana-santa-pascua.md
+  - Expresiones:
+      - expressions/index.md

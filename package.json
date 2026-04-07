@@ -1,0 +1,23 @@
+{
+  "private": true,
+  "scripts": {
+    "lint:md": "markdownlint-cli2 'docs/**/*.md'",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check .",
+    "setup": "pip install -r requirements.txt && npm install",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9",
+    "lint-staged": "^15",
+    "markdownlint-cli2": "^0.22",
+    "oxfmt": "^0.44"
+  },
+  "lint-staged": {
+    "docs/**/*.md": [
+      "markdownlint-cli2",
+      "oxfmt --check"
+    ],
+    "*.{yaml,json}": "oxfmt --check"
+  }
+}
