@@ -53,6 +53,7 @@ nav:
       - grammar/index.md
       - Pronombres: grammar/pronombres.md
       - El alfabeto: grammar/alfabeto.md
+      - Los números: grammar/numeros.md
       - Signos de puntuación: grammar/puntuacion.md
       - Tiempos verbales:
           - Presente de indicativo: grammar/tenses/presente-indicativo.md
