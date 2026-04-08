@@ -40,6 +40,7 @@ markdown_extensions:
   - attr_list
   - def_list
   - footnotes
+  - pymdownx.tilde
   - toc:
       permalink: true
 
@@ -51,6 +52,7 @@ nav:
   - Gramática:
       - grammar/index.md
       - Pronombres: grammar/pronombres.md
+      - El alfabeto: grammar/alfabeto.md
       - Signos de puntuación: grammar/puntuacion.md
       - Tiempos verbales:
           - Presente de indicativo: grammar/tenses/presente-indicativo.md
