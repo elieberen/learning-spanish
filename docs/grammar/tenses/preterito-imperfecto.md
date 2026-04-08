@@ -97,6 +97,7 @@ Para hablar de hábitos del pasado, también se puede usar **soler** en imperfec
 
 ## Relacionado
 
+- [Los pretéritos: cuándo usar cada uno](preteritos-cuando-usar.md)
 - [Presente de indicativo](presente-indicativo.md)
 - [Pretérito perfecto](preterito-perfecto.md)
 - [Pretérito indefinido](preterito-indefinido.md)

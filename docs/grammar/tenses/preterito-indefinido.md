@@ -177,6 +177,7 @@ Solo cambian en 3ª persona (él/ella/ellos):
 
 ## Relacionado
 
+- [Los pretéritos: cuándo usar cada uno](preteritos-cuando-usar.md)
 - [Presente de indicativo](presente-indicativo.md)
 - [Pretérito perfecto](preterito-perfecto.md)
 - [Pretérito imperfecto](preterito-imperfecto.md)

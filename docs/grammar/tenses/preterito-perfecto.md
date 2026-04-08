@@ -96,6 +96,7 @@ tags:
 
 ## Relacionado
 
+- [Los pretéritos: cuándo usar cada uno](preteritos-cuando-usar.md)
 - [Presente de indicativo](presente-indicativo.md)
 - [Pretérito indefinido](preterito-indefinido.md)
 - [Pretérito imperfecto](preterito-imperfecto.md)
