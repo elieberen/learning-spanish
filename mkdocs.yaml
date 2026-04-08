@@ -51,6 +51,7 @@ nav:
   - Gramática:
       - grammar/index.md
       - Pronombres: grammar/pronombres.md
+      - Signos de puntuación: grammar/puntuacion.md
       - Tiempos verbales:
           - Presente de indicativo: grammar/tenses/presente-indicativo.md
           - Pretérito perfecto: grammar/tenses/preterito-perfecto.md

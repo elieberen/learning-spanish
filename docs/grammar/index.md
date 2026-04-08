@@ -12,6 +12,7 @@ Reglas gramaticales organizadas por tema.
 ### Básico
 
 - [Pronombres](pronombres.md) — personas gramaticales, tipos de pronombres, tabla resumen
+- [Signos de puntuación](puntuacion.md) — nombres de signos, reglas, vocabulario
 
 ### Tiempos verbales
 
