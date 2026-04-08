@@ -19,7 +19,10 @@ tags:
 | vosotros    | asteis | isteis | isteis |
 | ellos/Uds.  |   aron |  ieron |  ieron |
 
-## Ejemplos regulares (tabla)
+> [!NOTE]
+> 🇺🇦 **Nosotros** у -ar та -ir дієсловах має ту саму форму, що й у presente de indicativo: _hablamos_ (сьогодні/вчора), _vivimos_ (сьогодні/вчора). Тільки контекст визначає час. Для -er це не так: _comemos_ (presente) ≠ _comimos_ (indefinido).
+
+## Ejemplos regulares
 
 | Persona  | hablar (-ar) | comer (-er) | vivir (-ir) |
 | -------- | ------------ | ----------- | ----------- |
@@ -30,7 +33,56 @@ tags:
 | vosotros | hablasteis   | comisteis   | vivisteis   |
 | ellos    | hablaron     | comieron    | vivieron    |
 
-## Irregulares comunes (tabla: personas × verbos)
+## Cambios ortográficos: -car, -gar, -zar
+
+Solo cambian en la forma **yo** (para mantener el sonido):
+
+| Tipo | Cambio | Infinitivo | Yo         | Resto regular        |
+| ---- | ------ | ---------- | ---------- | -------------------- |
+| -car | c → qu | buscar     | bus**qu**é | buscaste, buscó...   |
+| -gar | g → gu | llegar     | lle**gu**é | llegaste, llegó...   |
+| -zar | z → c  | empezar    | empe**c**é | empezaste, empezó... |
+
+Más ejemplos:
+
+- **-car:** tocar → to**qu**é, sacar → sa**qu**é, explicar → expli**qu**é
+- **-gar:** pagar → pa**gu**é, jugar → ju**gu**é, navegar → nave**gu**é
+- **-zar:** comenzar → comen**c**é, almorzar → almor**c**é, cruzar → cru**c**é
+
+## Verbos irregulares: raíces especiales
+
+Muchos verbos irregulares comparten las **mismas terminaciones** especiales (sin tilde en yo / él):
+
+| Terminación |
+| ----------: |
+|          -e |
+|       -iste |
+|          -o |
+|       -imos |
+|     -isteis |
+|      -ieron |
+
+### Raíces irregulares (resumen)
+
+| Infinitivo | Raíz      | Yo      | Él/ella |
+| ---------- | --------- | ------- | ------- |
+| estar      | estuv-    | estuve  | estuvo  |
+| tener      | tuv-      | tuve    | tuvo    |
+| poder      | pud-      | pude    | pudo    |
+| poner      | pus-      | puse    | puso    |
+| saber      | sup-      | supe    | supo    |
+| querer     | quis-     | quise   | quiso   |
+| venir      | vin-      | vine    | vino    |
+| hacer      | hic-/hiz- | hice    | hizo    |
+| decir      | dij-      | dije    | dijo    |
+| traer      | traj-     | traje   | trajo   |
+| conducir   | conduj-   | conduje | condujo |
+| andar      | anduv-    | anduve  | anduvo  |
+
+> [!WARNING]
+> Los verbos con raíz en **-j-** (decir, traer, conducir) pierden la **i** en la 3ª persona del plural: dijeron (no ~~dijieron~~), trajeron (no ~~trajieron~~), condujeron (no ~~condujieron~~).
+
+### Conjugación completa (irregulares principales)
 
 | Persona  |   ser/ir |       estar |     tener |     hacer |     decir |     ver |      traer |
 | -------- | -------: | ----------: | --------: | --------: | --------: | ------: | ---------: |
@@ -41,16 +93,29 @@ tags:
 | vosotros | fuisteis | estuvisteis | tuvisteis | hicisteis | dijisteis | visteis | trajisteis |
 | ellos    |   fueron |  estuvieron |  tuvieron |  hicieron |   dijeron |  vieron |   trajeron |
 
-## Más irregulares
+| Persona  |     poder |     saber |     querer |     venir |     poner |       andar |
+| -------- | --------: | --------: | ---------: | --------: | --------: | ----------: |
+| yo       |      pude |      supe |      quise |      vine |      puse |      anduve |
+| tú       |   pudiste |   supiste |   quisiste |   viniste |   pusiste |   anduviste |
+| él/ella  |      pudo |      supo |      quiso |      vino |      puso |      anduvo |
+| nosotros |   pudimos |   supimos |   quisimos |   vinimos |   pusimos |   anduvimos |
+| vosotros | pudisteis | supisteis | quisisteis | vinisteis | pusisteis | anduvisteis |
+| ellos    |  pudieron |  supieron |  quisieron |  vinieron |  pusieron |  anduvieron |
 
-| Persona  |     poder |     saber |     querer |     venir |     poner |     dar |       andar |
-| -------- | --------: | --------: | ---------: | --------: | --------: | ------: | ----------: |
-| yo       |      pude |      supe |      quise |      vine |      puse |      di |      anduve |
-| tú       |   pudiste |   supiste |   quisiste |   viniste |   pusiste |   diste |   anduviste |
-| él/ella  |      pudo |      supo |      quiso |      vino |      puso |     dio |      anduvo |
-| nosotros |   pudimos |   supimos |   quisimos |   vinimos |   pusimos |   dimos |   anduvimos |
-| vosotros | pudisteis | supisteis | quisisteis | vinisteis | pusisteis | disteis | anduvisteis |
-| ellos    |  pudieron |  supieron |  quisieron |  vinieron |  pusieron |  dieron |  anduvieron |
+### Dar: un verbo especial
+
+**Dar** es un verbo -ar pero usa las terminaciones de -er/-ir **sin tildes**:
+
+| Persona  | dar     |
+| -------- | ------- |
+| yo       | di      |
+| tú       | diste   |
+| él/ella  | dio     |
+| nosotros | dimos   |
+| vosotros | disteis |
+| ellos    | dieron  |
+
+Comparación: verbo -ar regular _hablar_ (habl**é**, habl**ó**) vs _dar_ (d**i**, d**io**) — sin tilde.
 
 ## Verbos con cambio vocálico (e→i, o→u)
 
@@ -104,7 +169,10 @@ Solo cambian en 3ª persona (él/ella/ellos):
 
 - Contrasta con perfecto (experiencias/resultado) e imperfecto (contexto/habitual).
 - **ser** e **ir** tienen las mismas formas en indefinido (fui, fuiste, fue...) — el contexto aclara el significado.
+- **dar** es -ar pero se conjuga como -er/-ir y sin tildes (di, diste, dio...).
 - Los verbos con raíz irregular (tuve, pude, supe, etc.) no llevan tilde.
+- **Nosotros** en -ar y -ir es igual que en presente: _hablamos_, _vivimos_. Solo el contexto aclara el tiempo.
+- Recuerda los cambios ortográficos: -car → -qué, -gar → -gué, -zar → -cé.
 - Practica con tus propias frases del diario: indica cuándo ocurrió cada acción.
 
 ## Relacionado
