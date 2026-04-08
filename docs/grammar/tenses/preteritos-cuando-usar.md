@@ -18,7 +18,9 @@ Esta página compara los tres tiempos del pasado (perfecto, indefinido, imperfec
 | ------------------------------------------- | -------------- | ------------------------------------------- |
 | ¿Acción reciente / experiencia hasta ahora? | **Perfecto**   | _Hoy he comido paella._                     |
 | ¿Acción terminada en un momento concreto?   | **Indefinido** | _Ayer comí paella._                         |
-| ¿Descripción, hábito o acción en progreso?  | **Imperfecto** | _De niña, comía paella todos los domingos._ |
+| ¿Rutina o hábito del pasado?                | **Imperfecto** | _De niña, comía paella todos los domingos._ |
+| ¿Descripción, estado, hora, tiempo?         | **Imperfecto** | _Era un día soleado. Hacía calor._          |
+| ¿Cuando tenía X años...?                    | **Imperfecto** | _Cuando tenía 18 años, iba a la discoteca._ |
 
 ## Marcadores temporales: guía rápida
 
@@ -54,12 +56,13 @@ Acciones **terminadas** en un momento **concreto** del pasado. Hechos puntuales,
 
 ### Pretérito imperfecto
 
-**Descripciones**, **hábitos** del pasado, acciones **en progreso** que sirven de fondo.
+**Descripciones**, **hábitos** del pasado, **tener + edad** para situar una época.
 
-- _**Era** un día soleado. **Había** mucha gente._ (descripción)
-- _De niño, **jugaba** al fútbol todos los sábados._ (hábito)
-- _**Tenía** hambre. **Estaba** cansado._ (estado)
-- _**Eran** las ocho de la mañana._ (hora)
+1. **Rutina / hábitos:** _De niño, **jugaba** al fútbol todos los sábados._
+2. **Describir en el pasado:** _**Era** un día soleado. **Había** mucha gente. **Tenía** hambre._
+3. **Tener + edad:** _Cuando **tenía** 18 años, me **gustaba** ir a la discoteca._
+
+Más contexto: hora (_**Eran** las ocho_), tiempo atmosférico (_**Hacía** frío_), cortesía (_**Quería** pedirte un favor_).
 
 ## Indefinido vs imperfecto juntos
 
