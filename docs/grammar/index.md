@@ -9,6 +9,10 @@ Reglas gramaticales organizadas por tema.
 
 ## Secciones
 
+### Básico
+
+- [Pronombres](pronombres.md) — personas gramaticales, tipos de pronombres, tabla resumen
+
 ### Tiempos verbales
 
 - [Presente de indicativo](tenses/presente-indicativo.md)

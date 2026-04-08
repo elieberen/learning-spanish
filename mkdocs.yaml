@@ -50,6 +50,7 @@ nav:
   - Inicio: index.md
   - Gramática:
       - grammar/index.md
+      - Pronombres: grammar/pronombres.md
       - Tiempos verbales:
           - Presente de indicativo: grammar/tenses/presente-indicativo.md
           - Pretérito perfecto: grammar/tenses/preterito-perfecto.md
