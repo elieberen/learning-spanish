@@ -17,6 +17,7 @@ Reglas gramaticales organizadas por tema.
 - [El alfabeto](alfabeto.md) — letras, sonidos, combinaciones, ortografía
 - [Los números](numeros.md) — cardinales, decimales, dinero, matemáticas
 - [Signos de puntuación](puntuacion.md) — nombres de signos, reglas, vocabulario
+- [Terminología gramatical](terminologia.md) — partes de la oración, tipos de palabras, vocabulario de clase
 
 ### Tiempos verbales
 

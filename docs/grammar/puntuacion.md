@@ -103,16 +103,14 @@ En español se prefieren las **comillas angulares** (« »), luego las dobles ("
 | signo de puntuación | punctuation mark    | розділовий знак         |
 | mayúscula           | uppercase / capital | велика літера           |
 | minúscula           | lowercase           | мала літера             |
-| letra               | letter              | літера / буква          |
-| vocal               | vowel               | голосна                 |
-| consonante          | consonant           | приголосна              |
-| sílaba              | syllable            | склад                   |
-| palabra             | word                | слово                   |
-| oración / frase     | sentence            | речення                 |
-| párrafo             | paragraph           | абзац / параграф        |
 | acento / tilde      | accent mark         | наголос / знак наголосу |
 | diéresis (ü)        | diaeresis           | діерезис / трема        |
 | eñe (ñ)             | eñe (ñ)             | енье (ñ)                |
+| espacio             | space               | пробіл                  |
+| sangría             | indentation         | відступ                 |
+| subrayar            | to underline        | підкреслити             |
+| negrita             | bold                | жирний шрифт            |
+| cursiva             | italic              | курсив                  |
 
 > [!WARNING]
 > **Tilde** tiene dos significados:
@@ -121,11 +119,8 @@ En español se prefieren las **comillas angulares** (« »), luego las dobles ("
 > 2. El símbolo **~** (virgulilla) — en informática y sobre la ñ.
 >
 > En clase de español, "tilde" casi siempre significa el acento (´).
-> | espacio | space | пробіл |
-> | sangría | indentation | відступ |
-> | subrayar | to underline | підкреслити |
-> | negrita | bold | жирний шрифт |
-> | cursiva | italic | курсив |
+
+Para más vocabulario gramatical (sustantivo, verbo, adjetivo, partes de la oración...), ver [Terminología gramatical](terminologia.md).
 
 ## Vocabulario técnico / informática
 
