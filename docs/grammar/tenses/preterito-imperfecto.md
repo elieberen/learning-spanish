@@ -46,13 +46,52 @@ tags:
 
 ## Uso / cuándo usar
 
-- **Descripciones y contexto en el pasado:** _Era un día soleado. Había mucha gente en la calle._
-- **Hábitos o acciones repetidas:** _De niño, jugaba al fútbol todos los sábados._
-- **Acciones en progreso / trasfondo:** _Estaba leyendo cuando sonó el teléfono._
-- **Estados físicos o emocionales:** _Tenía hambre. Estaba cansado._
-- **Hora y tiempo atmosférico:** _Eran las ocho. Hacía frío._
-- **Edad en el pasado:** _Cuando tenía 10 años, vivía en Valencia._
-- **Cortesía (peticiones suaves):** _Quería pedirte un favor._
+Tres casos principales:
+
+| Caso                           | Pregunta clave                            | Ejemplo                                               |
+| ------------------------------ | ----------------------------------------- | ----------------------------------------------------- |
+| 1. Rutina / hábitos del pasado | ¿Qué hacías normalmente?                  | _De niño, jugaba al fútbol todos los sábados._        |
+| 2. Describir en el pasado      | ¿Cómo era? ¿Qué había? ¿Qué tiempo hacía? | _Era un día soleado. Había mucha gente._              |
+| 3. Tener + edad                | ¿Cuántos años tenías cuando...?           | _Cuando tenía 18 años, me gustaba ir a la discoteca._ |
+
+### 1. Rutina y hábitos del pasado
+
+Acciones que se repetían regularmente en el pasado:
+
+- _De niño, **jugaba** al fútbol todos los sábados._
+- _Siempre **desayunaba** a las ocho._
+- _Cada verano **íbamos** a la playa._
+- _Antes **vivíamos** en un piso más pequeño._
+- _**Estudiaba** español tres veces a la semana._
+- _Mi madre siempre me **contaba** cuentos antes de dormir._
+
+### 2. Describir en el pasado
+
+Descripciones, contexto, estados, hora, tiempo atmosférico — la "escena" de la historia:
+
+- _**Era** un día soleado. **Había** mucha gente en la calle._ (descripción de la escena)
+- _**Tenía** hambre. **Estaba** cansado._ (estado físico/emocional)
+- _**Eran** las ocho de la mañana._ (hora)
+- _**Hacía** frío y **llovía** mucho._ (tiempo atmosférico)
+- _La casa **era** grande y **tenía** un jardín bonito._ (descripción de un lugar)
+- _Mi abuela **era** muy simpática y **cocinaba** muy bien._ (descripción de una persona)
+
+### 3. Tener + edad (cuando tenía... años)
+
+Para situar acciones o descripciones en una época de tu vida:
+
+- _Cuando **tenía** 5 años, **vivía** en Valencia._
+- _Cuando **tenía** 18 años, me **gustaba** ir a la discoteca._
+- _Cuando **tenía** 10 años, **jugaba** con mis primos todos los días._
+- _A los 15 años, **quería** ser astronauta._
+
+> [!NOTE]
+> 🇺🇦 Конструкція _cuando tenía X años_ — це як українське "коли мені було X років". Далі завжди imperfecto (опис, звички), а не indefinido. Але якщо після цього йде конкретна подія — вона буде в indefinido: _Cuando tenía 10 años, **fui** a Disneyland._
+
+### Otros usos
+
+- **Acciones en progreso / trasfondo:** _**Estaba** leyendo cuando sonó el teléfono._
+- **Cortesía (peticiones suaves):** _**Quería** pedirte un favor._
 
 ## Alternativa: solía + infinitivo
 
@@ -97,6 +136,7 @@ Para hablar de hábitos del pasado, también se puede usar **soler** en imperfec
 
 ## Relacionado
 
+- [Los pretéritos: cuándo usar cada uno](preteritos-cuando-usar.md)
 - [Presente de indicativo](presente-indicativo.md)
 - [Pretérito perfecto](preterito-perfecto.md)
 - [Pretérito indefinido](preterito-indefinido.md)
